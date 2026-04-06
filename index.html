@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="IVANIVNA nail studio — Profesionální manikúra a nail art. Gelové nehty, akrylové nehty, klasická manikúra a péče o ruce.">
+    <meta name="keywords" content="manikúra, nehty, gelové nehty, nail art, péče o ruce, Ivanna Pishta">
+    <title>IVANIVNA • nail studio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ===== NAVIGATION ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-text">IVANIVNA</span>
+                <span class="logo-divider">•</span>
+                <span class="logo-sub">nail studio</span>
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about" data-i18n="nav_about">O mně</a></li>
+                <li><a href="#services" data-i18n="nav_services">Služby</a></li>
+                <li><a href="#gallery" data-i18n="nav_gallery">Galerie</a></li>
+                <li><a href="#reviews" data-i18n="nav_reviews">Recenze</a></li>
+                <li><a href="#contact" data-i18n="nav_contact">Kontakt</a></li>
+            </ul>
+
+            <div class="nav-right">
+                <div class="lang-switcher" id="langSwitcher">
+                    <button class="lang-btn active" data-lang="cs">CZ</button>
+                    <button class="lang-btn" data-lang="ua">UA</button>
+                    <button class="lang-btn" data-lang="en">EN</button>
+                </div>
+                <a href="#contact" class="nav-cta" data-i18n="nav_cta">Objednat se</a>
+                <button class="hamburger" id="hamburger" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <img src="images/hero.png" alt="IVANIVNA nail studio" class="hero-img">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge" data-i18n="hero_badge">✨ Profesionální péče o vaše nehty</div>
+            <h1 class="hero-title">
+                <span class="hero-title-line1">IVANIVNA</span>
+                <span class="hero-title-divider">•</span>
+                <span class="hero-title-line2">nail studio</span>
+            </h1>
+            <p class="hero-subtitle" data-i18n="hero_subtitle">Krása je v detailech. Svěřte své ruce do profesionální péče.</p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary" data-i18n="hero_cta">Objednat se</a>
+                <a href="#services" class="btn btn-outline" data-i18n="hero_services">Naše služby</a>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <div class="scroll-indicator">
+                <div class="scroll-dot"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image reveal-left">
+                    <div class="about-img-wrapper">
+                        <img src="images/hero.png" alt="Ivanna Pishta">
+                        <div class="about-img-accent"></div>
+                    </div>
+                </div>
+                <div class="about-content reveal-right">
+                    <span class="section-tag" data-i18n="about_tag">Příběh</span>
+                    <h2 class="section-title" data-i18n="about_title">O mně</h2>
+                    <div class="title-line"></div>
+                    <p class="about-text" data-i18n="about_text1">
+                        Jmenuji se Ivanna Pishta a manikúra je mou vášní. Každý nehet je pro mě malé umělecké plátno, na kterém tvořím krásu.
+                    </p>
+                    <p class="about-text" data-i18n="about_text2">
+                        Věřím, že krásné nehty dokáží zvednout sebevědomí a rozjasnit den. Proto ke každé klientce přistupuji individuálně a s maximální péčí.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number" data-count="500">0</span><span class="stat-plus">+</span>
+                            <span class="stat-label" data-i18n="stat_clients">Spokojených klientek</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-count="1000">0</span><span class="stat-plus">+</span>
+                            <span class="stat-label" data-i18n="stat_designs">Unikátních designů</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-count="3">0</span><span class="stat-plus">+</span>
+                            <span class="stat-label" data-i18n="stat_years">Let zkušeností</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SERVICES SECTION ===== -->
+    <section class="section services" id="services">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-tag" data-i18n="services_tag">Co nabízím</span>
+                <h2 class="section-title" data-i18n="services_title">Služby & Ceník</h2>
+                <div class="title-line center"></div>
+                <p class="section-desc" data-i18n="services_desc">Vyberte si z nabídky profesionálních služeb přizpůsobených vašim přáním.</p>
+            </div>
+
+            <div class="services-table-wrapper reveal-up">
+                <table class="services-table" id="servicesTable">
+                    <thead>
+                        <tr>
+                            <th data-i18n="table_service">Služba</th>
+                            <th data-i18n="table_desc">Popis</th>
+                            <th data-i18n="table_price">Cena</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="service-name">
+                                <span class="service-icon">💅</span>
+                                <span data-i18n="s1_name">Klasická manikúra</span>
+                            </td>
+                            <td data-i18n="s1_desc">Úprava, výživa</td>
+                            <td class="price">450 – 600 Kč</td>
+                        </tr>
+                        <tr>
+                            <td class="service-name">
+                                <span class="service-icon">🌸</span>
+                                <span data-i18n="s2_name">P.Shine</span>
+                            </td>
+                            <td data-i18n="s2_desc">Japonská manikúra</td>
+                            <td class="price">550 – 700 Kč</td>
+                        </tr>
+                        <tr>
+                            <td class="service-name">
+                                <span class="service-icon">✨</span>
+                                <span data-i18n="s3_name">Gellak / Shellac</span>
+                            </td>
+                            <td data-i18n="s3_desc">Vč. manikúry</td>
+                            <td class="price">750 – 950 Kč</td>
+                        </tr>
+                        <tr>
+                            <td class="service-name">
+                                <span class="service-icon">💎</span>
+                                <span data-i18n="s4_name">Nová modeláž</span>
+                            </td>
+                            <td data-i18n="s4_desc">Gel / Polygel</td>
+                            <td class="price">900 – 1 200 Kč</td>
+                        </tr>
+                        <tr>
+                            <td class="service-name">
+                                <span class="service-icon">🔄</span>
+                                <span data-i18n="s5_name">Doplnění modeláže</span>
+                            </td>
+                            <td data-i18n="s5_desc">Korekce</td>
+                            <td class="price">750 – 950 Kč</td>
+                        </tr>
+                        <tr>
+                            <td class="service-name">
+                                <span class="service-icon">❌</span>
+                                <span data-i18n="s6_name">Odstranění materiálu</span>
+                            </td>
+                            <td data-i18n="s6_desc">Bez nové aplikace</td>
+                            <td class="price">300 – 450 Kč</td>
+                        </tr>
+                        <tr>
+                            <td class="service-name">
+                                <span class="service-icon">🎨</span>
+                                <span data-i18n="s7_name">Zdobení (Nail Art)</span>
+                            </td>
+                            <td data-i18n="s7_desc">Za každý nehet</td>
+                            <td class="price">20 – 50 Kč / nehet</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="services-note reveal-up">
+                <p data-i18n="services_note">💡 Ceny jsou orientační a mohou se lišit podle náročnosti designu. Pro přesnou kalkulaci mě kontaktujte.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== GALLERY SECTION ===== -->
+    <section class="section gallery" id="gallery">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-tag" data-i18n="gallery_tag">Portfolio</span>
+                <h2 class="section-title" data-i18n="gallery_title">Galerie prací</h2>
+                <div class="title-line center"></div>
+                <p class="section-desc" data-i18n="gallery_desc">Prohlédněte si ukázky mé práce a najděte inspiraci pro vaše nehty.</p>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item reveal-up" data-delay="0">
+                    <img src="images/gallery2.png" alt="French manikúra" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">🔍</span>
+                        <span data-i18n="g1_label">French manikúra</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal-up" data-delay="100">
+                    <img src="images/gallery3.png" alt="Klasická manikúra" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">🔍</span>
+                        <span data-i18n="g2_label">Klasická manikúra</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal-up" data-delay="200">
+                    <img src="images/gallery4.png" alt="Nail art" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">🔍</span>
+                        <span data-i18n="g3_label">Nail art</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== REVIEWS SECTION ===== -->
+    <section class="section reviews" id="reviews">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-tag" data-i18n="reviews_tag">Hodnocení</span>
+                <h2 class="section-title" data-i18n="reviews_title">Co říkají klientky</h2>
+                <div class="title-line center"></div>
+            </div>
+
+            <div class="reviews-grid">
+                <div class="review-card reveal-up" data-delay="0">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text" data-i18n="r1_text">"Ivanna je úžasná! Nehty drží perfektně a design je vždy přesně podle mých představ. Doporučuji všem!"</p>
+                    <div class="review-author">
+                        <div class="review-avatar">K</div>
+                        <div>
+                            <span class="review-name">Kateřina M.</span>
+                            <span class="review-date" data-i18n="r1_date">Stálá klientka</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card reveal-up" data-delay="150">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text" data-i18n="r2_text">"Konečně jsem našla svou nehtařku! Profesionální přístup, krásné prostředí a vždy úžasný výsledek."</p>
+                    <div class="review-author">
+                        <div class="review-avatar">L</div>
+                        <div>
+                            <span class="review-name">Lucie V.</span>
+                            <span class="review-date" data-i18n="r2_date">Stálá klientka</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card reveal-up" data-delay="300">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text" data-i18n="r3_text">"Skvělá práce a příjemná atmosféra. Ivanna vždy poradí s designem a výsledek předčí očekávání."</p>
+                    <div class="review-author">
+                        <div class="review-avatar">M</div>
+                        <div>
+                            <span class="review-name">Marie S.</span>
+                            <span class="review-date" data-i18n="r3_date">Stálá klientka</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-tag" data-i18n="contact_tag">Spojte se se mnou</span>
+                <h2 class="section-title" data-i18n="contact_title">Kontakt</h2>
+                <div class="title-line center"></div>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info reveal-left">
+                    <div class="contact-card">
+                        <div class="contact-item">
+                            <div class="contact-icon">📱</div>
+                            <div>
+                                <h4 data-i18n="contact_phone_label">Telefon</h4>
+                                <p class="contact-value"><a href="tel:+420732535437" style="color: inherit;">+420 732 535 437</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">✉️</div>
+                            <div>
+                                <h4>Email</h4>
+                                <p class="contact-value"><a href="mailto:ivanka.pishta@email.cz" style="color: inherit;">Ivanka Pishta</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📸</div>
+                            <div>
+                                <h4>Instagram</h4>
+                                <p class="contact-value"><a href="https://www.instagram.com/ivanivna_nailsss/" target="_blank" rel="noopener" style="color: inherit;">@ivanivna_nailsss</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📍</div>
+                            <div>
+                                <h4 data-i18n="contact_address_label">Adresa</h4>
+                                <p class="contact-value">Chrastavská, 460 01 Liberec</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-hours">
+                        <h4 data-i18n="contact_hours_label">🕐 Otevírací doba</h4>
+                        <div class="hours-grid">
+                            <span data-i18n="hours_weekdays">Po — Pá:</span>
+                            <span>— doplnit —</span>
+                            <span data-i18n="hours_saturday">So:</span>
+                            <span>— doplnit —</span>
+                            <span data-i18n="hours_sunday">Ne:</span>
+                            <span data-i18n="hours_closed">Zavřeno</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper reveal-right">
+                    <form class="contact-form" id="contactForm">
+                        <h3 data-i18n="form_title">Napište mi</h3>
+                        <div class="form-group">
+                            <input type="text" id="formName" required placeholder=" ">
+                            <label for="formName" data-i18n="form_name">Jméno</label>
+                            <div class="form-line"></div>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="formEmail" required placeholder=" ">
+                            <label for="formEmail">Email</label>
+                            <div class="form-line"></div>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="formPhone" placeholder=" ">
+                            <label for="formPhone" data-i18n="form_phone">Telefon</label>
+                            <div class="form-line"></div>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="formMessage" rows="4" required placeholder=" "></textarea>
+                            <label for="formMessage" data-i18n="form_message">Zpráva</label>
+                            <div class="form-line"></div>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full" data-i18n="form_submit">Odeslat zprávu</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <span class="logo-text">IVANIVNA</span>
+                        <span class="logo-divider">•</span>
+                        <span class="logo-sub">nail studio</span>
+                    </div>
+                    <p class="footer-tagline" data-i18n="footer_tagline">Krása je v detailech</p>
+                </div>
+                <div class="footer-social">
+                    <a href="https://www.instagram.com/ivanivna_nailsss/" target="_blank" rel="noopener" class="social-link" aria-label="Instagram" title="Instagram">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5"/></svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="Facebook" title="Facebook">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="TikTok" title="TikTok">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 IVANIVNA nail studio. <span data-i18n="footer_rights">Všechna práva vyhrazena.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== LIGHTBOX ===== -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Zavřít">&times;</button>
+        <button class="lightbox-prev" id="lightboxPrev" aria-label="Předchozí">&#10094;</button>
+        <button class="lightbox-next" id="lightboxNext" aria-label="Další">&#10095;</button>
+        <img src="" alt="" class="lightbox-img" id="lightboxImg">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
